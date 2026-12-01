@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "createdAt": "2026-11-30T20:54:36.176Z",
+        "reason": "User brief pins the page to the PietroAristonCoachingSite look and Apple feel; that reference site's type system is Instrument Sans, so the face is intentional, not a default."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T20:54:36.188Z",
+        "reason": "False positive, measured in the rendered page: the evidence section's 1px top border sits 40px above the first text (computed padding-top 40px at 1440px); no child is flush."
+      }
+    ]
+  }
+}

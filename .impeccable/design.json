@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T21:44:48Z",
+  "title": "Design System: Mahitahi Outcomes Tool",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "#0a0a0a",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1c1c1c",
+          "#313131",
+          "#4a4a4a",
+          "#666666",
+          "#878787",
+          "#b2b2b2",
+          "#e0e0e0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#121212",
+          "#2b2b2b",
+          "#474747",
+          "#636363",
+          "#808080",
+          "#9f9f9f",
+          "#c9c9c9",
+          "#ffffff"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft Paper",
+        "canonical": "#f5f5f5",
+        "tonalRamp": [
+          "#111111",
+          "#2a2a2a",
+          "#454545",
+          "#616161",
+          "#7e7e7e",
+          "#9e9e9e",
+          "#c9c9c9",
+          "#f5f5f5"
+        ]
+      },
+      "soft-strong": {
+        "role": "neutral",
+        "displayName": "Soft Paper, Strong",
+        "canonical": "#ececec",
+        "tonalRamp": [
+          "#111111",
+          "#2a2a2a",
+          "#454545",
+          "#616161",
+          "#7e7e7e",
+          "#9e9e9e",
+          "#c5c5c5",
+          "#ececec"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "rgba(10, 10, 10, 0.6)",
+        "tonalRamp": [
+          "#101010",
+          "#292929",
+          "#444444",
+          "#585858",
+          "#6c6c6c",
+          "#8a8a8a",
+          "#b4b4b4",
+          "#e2e2e2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(10, 10, 10, 0.12)",
+        "tonalRamp": [
+          "#101010",
+          "#292929",
+          "#444444",
+          "#606060",
+          "#7d7d7d",
+          "#a2a2a2",
+          "#c9c9c9",
+          "#e3e3e3"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "rgba(10, 10, 10, 0.2)",
+        "tonalRamp": [
+          "#101010",
+          "#292929",
+          "#444444",
+          "#606060",
+          "#7d7d7d",
+          "#9f9f9f",
+          "#bdbdbd",
+          "#cecece"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Control Line",
+        "canonical": "rgba(10, 10, 10, 0.55)",
+        "tonalRamp": [
+          "#101010",
+          "#292929",
+          "#444444",
+          "#5b5b5b",
+          "#787878",
+          "#929292",
+          "#b6b6b6",
+          "#e0e0e0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Portfolio Display",
+        "purpose": "The person's Outcome Portfolio title; the only display-scale text in the app."
+      },
+      "headline": {
+        "displayName": "Evidence Heading",
+        "purpose": "Section heading above the two-column ledger."
+      },
+      "title": {
+        "displayName": "Card Title",
+        "purpose": "Evidence card titles; column heads step up slightly at 0.95rem."
+      },
+      "body": {
+        "displayName": "Body Copy",
+        "purpose": "Card descriptions, helper text, empty states and dialog copy."
+      },
+      "label": {
+        "displayName": "Tracked Label",
+        "purpose": "Field labels, group heads and state labels; the 12px uppercase metadata floor."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-menu",
+        "value": "0 1.5rem 3.75rem rgba(10, 10, 10, 0.16), 0 0.125rem 0.5rem rgba(10, 10, 10, 0.06)",
+        "purpose": "Person, quarter and outcome menus, and the quarter info popover."
+      },
+      {
+        "name": "add-sheet",
+        "value": "0 2.5rem 6rem rgba(10, 10, 10, 0.3), 0 0.125rem 0.5rem rgba(10, 10, 10, 0.08)",
+        "purpose": "The Add activity and Add goal dialog."
+      },
+      {
+        "name": "completion-dialog",
+        "value": "0 2rem 5rem rgba(10, 10, 10, 0.28), 0 0.125rem 0.5rem rgba(10, 10, 10, 0.08)",
+        "purpose": "The reason-confirmation completion dialog."
+      },
+      {
+        "name": "menu-focus-inset",
+        "value": "inset 0 0 0 2px #0a0a0a",
+        "purpose": "Keyboard focus on a menu option, replacing the global outline inside the floating panel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Default easing for state transitions and entrances."
+      },
+      {
+        "name": "ease-in",
+        "value": "cubic-bezier(0.4, 0, 1, 1)",
+        "purpose": "Exit easing for closing dialogs and backdrops."
+      },
+      {
+        "name": "dur-fast",
+        "value": "140ms",
+        "purpose": "Hover and focus micro-states, dialog exits and the checkbox pop."
+      },
+      {
+        "name": "dur-base",
+        "value": "180ms",
+        "purpose": "Border and background state changes; menu and popover fades."
+      },
+      {
+        "name": "dur-slow",
+        "value": "260ms",
+        "purpose": "Card row entrance and the close-animation fallback."
+      },
+      {
+        "name": "row-stagger",
+        "value": "22ms",
+        "purpose": "Per-card entrance delay, capped at the sixth card in JS."
+      },
+      {
+        "name": "swap-in",
+        "value": "240ms",
+        "purpose": "Value-swap pulse on the portfolio title, person name, field value and helper."
+      },
+      {
+        "name": "check-pop",
+        "value": "160ms",
+        "purpose": "Scale pop when a task checkbox is ticked."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All animations and transitions collapse under prefers-reduced-motion; JS hide delays drop to 0."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "ledger",
+        "value": "880px",
+        "purpose": "The two evidence columns collapse to one."
+      },
+      {
+        "name": "stack",
+        "value": "700px",
+        "purpose": "Search goes full width, filter labels stack, person meta hides, the title drops to 1.6rem, and the info popover becomes a fixed bottom panel."
+      },
+      {
+        "name": "sheet",
+        "value": "640px",
+        "purpose": "The Add activity and Add goal dialogs become inset bottom sheets."
+      },
+      {
+        "name": "narrow",
+        "value": "400px",
+        "purpose": "The quarter trigger label wraps instead of truncating."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Pill Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The Complete and Done action: an ink-filled pill that inverts on hover.",
+      "html": "<button class='ds-btn-primary' type='button'><svg class='ds-btn-primary__icon' viewBox='0 0 16 16' fill='none' aria-hidden='true'><path d='m3.25 8.5 3 3 6.5-7' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Complete</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.55rem; padding: 0.45rem 0.9rem; border: 1px solid var(--ink, #0a0a0a); border-radius: var(--radius-pill, 999px); background: var(--ink, #0a0a0a); color: var(--paper, #fff); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); font-size: 0.78rem; font-weight: 500; line-height: 1.2; cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-btn-primary:hover { background: var(--paper, #fff); color: var(--ink, #0a0a0a); }\n.ds-btn-primary:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 3px; }\n.ds-btn-primary__icon { width: 0.8rem; height: 0.8rem; }"
+    },
+    {
+      "name": "Completed Button",
+      "kind": "button",
+      "refersTo": "button-completed",
+      "description": "The recorded state: a disabled ink-filled pill with paper text and a check, paired with the achievement sentence and reason.",
+      "html": "<button class='ds-btn-completed' type='button' disabled><svg class='ds-btn-completed__icon' viewBox='0 0 16 16' fill='none' aria-hidden='true'><path d='m3.25 8.5 3 3 6.5-7' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Completed</span></button>",
+      "css": ".ds-btn-completed { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 2.55rem; padding: 0.45rem 0.9rem; border: 1px solid var(--ink, #0a0a0a); border-radius: var(--radius-pill, 999px); background: var(--ink, #0a0a0a); color: var(--paper, #fff); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); font-size: 0.78rem; font-weight: 500; line-height: 1.2; cursor: default; opacity: 1; }\n.ds-btn-completed__icon { display: block; width: 0.8rem; height: 0.8rem; }"
+    },
+    {
+      "name": "Ghost Pill Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "The Cancel action: a transparent hairline pill that fills soft on hover.",
+      "html": "<button class='ds-btn-ghost' type='button'>Cancel</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 2.35rem; padding: 0.45rem 1rem; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: var(--radius-pill, 999px); background: transparent; color: var(--ink, #0a0a0a); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); font-size: 0.78rem; font-weight: 500; line-height: 1.2; cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-btn-ghost:hover { border-color: var(--line-strong, rgba(10, 10, 10, 0.2)); background: var(--soft, #f5f5f5); }\n.ds-btn-ghost:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "The pill search control with a muted magnifier and a soft clear disc.",
+      "html": "<div class='ds-search'><svg class='ds-search__icon' viewBox='0 0 16 16' fill='none' aria-hidden='true'><circle cx='7' cy='7' r='4.3' stroke='currentColor' stroke-width='1.5'/><path d='m10.4 10.4 3 3' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/></svg><input class='ds-search__input' type='search' placeholder='Search activities and goals' aria-label='Search activities and goals'><button class='ds-search__clear' type='button' aria-label='Clear search'><svg viewBox='0 0 16 16' fill='none' aria-hidden='true'><path d='m4.5 4.5 7 7m0-7-7 7' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/></svg></button></div>",
+      "css": ".ds-search { display: flex; align-items: center; gap: 0.45rem; width: min(21rem, 100%); min-height: 2.6rem; padding: 0.15rem 0.35rem 0.15rem 0.7rem; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: var(--radius-pill, 999px); background: var(--paper, #fff); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); transition: border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-search:focus-within { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 2px; }\n.ds-search__icon { width: 0.95rem; height: 0.95rem; flex: 0 0 auto; color: var(--muted, rgba(10, 10, 10, 0.6)); }\n.ds-search__input { width: 100%; min-width: 0; height: 2.1rem; padding: 0; border: 0; outline: 0; background: transparent; color: var(--ink, #0a0a0a); font: inherit; font-size: 0.84rem; line-height: 1.3; }\n.ds-search__input::placeholder { color: var(--muted, rgba(10, 10, 10, 0.6)); opacity: 1; }\n.ds-search__input::-webkit-search-cancel-button, .ds-search__input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }\n.ds-search__clear { display: grid; place-items: center; width: 1.65rem; height: 1.65rem; flex: 0 0 auto; padding: 0; border: 0; border-radius: 50%; background: var(--soft, #f5f5f5); color: var(--ink, #0a0a0a); cursor: pointer; }\n.ds-search__clear:hover { background: var(--soft-strong, #ececec); }\n.ds-search__clear:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 2px; }\n.ds-search__clear svg { width: 0.65rem; height: 0.65rem; }"
+    },
+    {
+      "name": "Picker Field",
+      "kind": "input",
+      "refersTo": "field-select",
+      "description": "The priority-outcome select: a 12px rounded field with a circular chevron that inverts when open.",
+      "html": "<button class='ds-select' type='button' aria-haspopup='listbox' aria-expanded='false'><span class='ds-select__label'>Be kinder to myself</span><span class='ds-select__icon' aria-hidden='true'><svg viewBox='0 0 16 16' fill='none'><path d='m3.5 6 4.5 4.5L12.5 6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg></span></button>",
+      "css": ".ds-select { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; max-width: 32rem; min-height: 2.55rem; padding: 0.35rem 0.45rem 0.35rem 0.85rem; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: 12px; background: var(--paper, #fff); color: var(--ink, #0a0a0a); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); text-align: left; cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-select:hover { border-color: var(--line-strong, rgba(10, 10, 10, 0.2)); background: var(--soft, #f5f5f5); }\n.ds-select[aria-expanded='true'] { border-color: var(--ink, #0a0a0a); background: var(--soft, #f5f5f5); }\n.ds-select:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 3px; }\n.ds-select__label { font-size: 1rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }\n.ds-select__icon { display: grid; place-items: center; width: 1.85rem; height: 1.85rem; flex: 0 0 auto; border: 1px solid var(--line-strong, rgba(10, 10, 10, 0.2)); border-radius: 50%; color: var(--ink, #0a0a0a); transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-select__icon svg { width: 42%; height: 42%; transition: transform 220ms var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-select:hover .ds-select__icon, .ds-select[aria-expanded='true'] .ds-select__icon { border-color: var(--ink, #0a0a0a); background: var(--ink, #0a0a0a); color: var(--paper, #fff); }\n.ds-select[aria-expanded='true'] .ds-select__icon svg { transform: rotate(180deg); }"
+    },
+    {
+      "name": "Person Pill",
+      "kind": "button",
+      "refersTo": "person-pill",
+      "description": "The person switcher: an ink avatar, name and plan/week inside a hairline pill.",
+      "html": "<button class='ds-person' type='button' aria-haspopup='listbox' aria-expanded='false'><span class='ds-person__avatar' aria-hidden='true'>AA</span><span class='ds-person__text'><span class='ds-person__name'>Amaia Apple</span><span class='ds-person__meta'>Wellbeing plan \u00b7 Week 6</span></span><svg class='ds-person__chevron' viewBox='0 0 16 16' fill='none' aria-hidden='true'><path d='m3.5 6 4.5 4.5L12.5 6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg></button>",
+      "css": ".ds-person { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 3rem; padding: 0.28rem 1rem 0.28rem 0.3rem; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: var(--radius-pill, 999px); background: transparent; color: var(--ink, #0a0a0a); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); text-align: left; cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-person:hover { border-color: var(--line-strong, rgba(10, 10, 10, 0.2)); background: var(--soft, #f5f5f5); }\n.ds-person:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 3px; }\n.ds-person__avatar { display: grid; place-items: center; width: 2.35rem; height: 2.35rem; flex: 0 0 auto; border-radius: 50%; background: var(--ink, #0a0a0a); color: var(--paper, #fff); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.03em; }\n.ds-person__text { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }\n.ds-person__name { font-size: 0.88rem; font-weight: 600; letter-spacing: -0.015em; line-height: 1.15; white-space: nowrap; }\n.ds-person__meta { color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; font-weight: 500; line-height: 1.2; white-space: nowrap; }\n.ds-person__chevron { width: 0.85rem; height: 0.85rem; flex: 0 0 auto; color: var(--muted, rgba(10, 10, 10, 0.6)); transition: transform var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-person[aria-expanded='true'] .ds-person__chevron { transform: rotate(180deg); }\n@media (max-width: 700px) { .ds-person__meta { display: none; } }"
+    },
+    {
+      "name": "Evidence Card",
+      "kind": "card",
+      "refersTo": "evidence-card",
+      "description": "The dated evidence unit: a flat soft card carrying only the latest matching date.",
+      "html": "<article class='ds-evidence-card'><time class='ds-evidence-card__date' datetime='2026-09-08'>8 Sep 2026</time><h4 class='ds-evidence-card__title'>Permission to do less</h4><p class='ds-evidence-card__desc'>Every fourth week, the plan drops by half. Rest is scheduled, not earned.</p></article>",
+      "css": ".ds-evidence-card { padding: 0.8rem 0.9rem 0.85rem; border: 1px solid rgba(10, 10, 10, 0.06); border-radius: 14px; background: var(--soft, #f5f5f5); color: var(--ink, #0a0a0a); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); }\n.ds-evidence-card__date { display: block; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.01em; line-height: 1.35; text-align: right; font-variant-numeric: tabular-nums; }\n.ds-evidence-card__title { margin: 0.35rem 0 0; font-size: 0.92rem; font-weight: 600; letter-spacing: -0.012em; line-height: 1.35; }\n.ds-evidence-card__desc { max-width: 56ch; margin: 0.2rem 0 0; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.82rem; line-height: 1.5; }"
+    },
+    {
+      "name": "Add Evidence Row",
+      "kind": "button",
+      "refersTo": "add-evidence",
+      "description": "The full-width add row at the foot of an evidence column; fills ink on hover and focus.",
+      "html": "<button class='ds-add-row' type='button'><span class='ds-add-row__icon' aria-hidden='true'><svg viewBox='0 0 16 16' fill='none'><path d='M8 3.25v9.5M3.25 8h9.5' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/></svg></span><span class='ds-add-row__label'>Add activity</span><svg class='ds-add-row__arrow' viewBox='0 0 16 16' fill='none' aria-hidden='true'><path d='M3 8h10M9 4l4 4-4 4' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg></button>",
+      "css": ".ds-add-row { display: flex; align-items: center; gap: 0.7rem; width: 100%; min-height: 3rem; padding: 0.6rem 0.85rem; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: 12px; background: transparent; color: var(--ink, #0a0a0a); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); font-size: 0.84rem; font-weight: 500; letter-spacing: -0.005em; text-align: left; cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-add-row:hover, .ds-add-row:focus-visible { border-color: var(--ink, #0a0a0a); background: var(--ink, #0a0a0a); color: var(--paper, #fff); }\n.ds-add-row:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 3px; }\n.ds-add-row__icon { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; flex: 0 0 auto; border: 1px solid var(--line-strong, rgba(10, 10, 10, 0.2)); border-radius: 50%; transition: border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-add-row:hover .ds-add-row__icon, .ds-add-row:focus-visible .ds-add-row__icon { border-color: rgba(255, 255, 255, 0.35); }\n.ds-add-row__icon svg { width: 0.7rem; height: 0.7rem; }\n.ds-add-row__label { flex: 1; }\n.ds-add-row__arrow { width: 1rem; height: 1rem; opacity: 0; transform: translateX(-4px); transition: opacity var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), transform var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-add-row:hover .ds-add-row__arrow, .ds-add-row:focus-visible .ds-add-row__arrow { opacity: 1; transform: none; }"
+    },
+    {
+      "name": "Checkbox Row",
+      "kind": "input",
+      "description": "The add-window row: a 1.5px control-line checkbox, uppercase meta, and an Added state; goal rows carry Progressed.",
+      "html": "<label class='ds-check-row'><input class='ds-check-row__input' type='checkbox'><span class='ds-check-row__text'><span class='ds-check-row__meta'><span>Progressed</span><time datetime='2026-09-25'>25 Sep 2026</time></span><span class='ds-check-row__title'>Finish the eight-week pain-education block</span><span class='ds-check-row__desc'>Know the triggers, the helpers, and the plan for a flare.</span></span><span class='ds-check-row__state' aria-hidden='true'>Added</span></label>",
+      "css": ".ds-check-row { display: grid; grid-template-columns: 1.3rem minmax(0, 1fr) auto; align-items: start; gap: 0.8rem; margin: 0 -0.5rem; padding: 0.8rem 0.5rem; border-radius: 0.6rem; font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); cursor: pointer; transition: background-color var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-check-row:hover { background: var(--soft, #f5f5f5); }\n.ds-check-row__input { -webkit-appearance: none; appearance: none; display: block; width: 1.3rem; height: 1.3rem; margin: 0.05rem 0 0; border: 1.5px solid var(--control-line, rgba(10, 10, 10, 0.55)); border-radius: 0.42rem; background-color: var(--paper, #fff); cursor: pointer; transition: background-color var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-check-row__input:checked { border-color: var(--ink, #0a0a0a); background-color: var(--ink, #0a0a0a); background-image: url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27 d=%27M13 4.5 6.5 11 3 7.5%27/%3E%3C/svg%3E'); background-repeat: no-repeat; background-position: center; background-size: 0.8rem; }\n.ds-check-row__input:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 2px; }\n.ds-check-row__text { display: flex; flex-direction: column; gap: 0.18rem; min-width: 0; padding-top: 0.05rem; }\n.ds-check-row__meta { display: flex; align-items: baseline; gap: 0.5rem; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.07em; line-height: 1.3; text-transform: uppercase; }\n.ds-check-row__meta time { color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.01em; text-transform: none; font-variant-numeric: tabular-nums; }\n.ds-check-row__title { font-size: 0.86rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.35; }\n.ds-check-row__desc { max-width: 52ch; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.78rem; line-height: 1.5; }\n.ds-check-row__state { min-width: 2.8rem; align-self: center; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; line-height: 1.3; text-align: right; text-transform: uppercase; opacity: 0; transform: translateX(2px); transition: opacity var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), transform var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-check-row:has(.ds-check-row__input:checked) .ds-check-row__state { opacity: 1; transform: none; }"
+    },
+    {
+      "name": "Completion Dialog",
+      "kind": "custom",
+      "description": "The recorded-completion decision: a required-reason dialog with a disabled primary until the reason is written.",
+      "html": "<div class='ds-confirm' role='dialog' aria-modal='true' aria-labelledby='ds-confirm-title'><div class='ds-confirm__head'><div><h2 class='ds-confirm__title' id='ds-confirm-title'>Complete this priority outcome?</h2><p class='ds-confirm__subtitle'>Be kinder to myself \u00b7 Q1 2026</p></div><button class='ds-confirm__close' type='button' aria-label='Close'><svg viewBox='0 0 16 16' fill='none' aria-hidden='true'><path d='m4 4 8 8M12 4l-8 8' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/></svg></button></div><div class='ds-confirm__body'><p>This records \u201cBe kinder to myself\u201d as achieved in Q1 2026. It cannot be completed again in a later quarter this financial year. You can still update the evidence.</p><label class='ds-confirm__label' for='ds-confirm-reason'>Why do you consider it complete?</label><textarea class='ds-confirm__textarea' id='ds-confirm-reason' rows='3' placeholder='A sentence is enough.'></textarea><p class='ds-confirm__hint'>The reason will be shown with the achievement.</p></div><div class='ds-confirm__foot'><button class='ds-confirm__cancel' type='button'>Cancel</button><button class='ds-confirm__confirm' type='button' disabled>Mark complete</button></div></div>",
+      "css": ".ds-confirm { width: 100%; max-width: 32rem; overflow: hidden; border-radius: 18px; background: var(--paper, #fff); color: var(--ink, #0a0a0a); box-shadow: 0 2rem 5rem rgba(10, 10, 10, 0.28), 0 0.125rem 0.5rem rgba(10, 10, 10, 0.08); font-family: var(--font, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif); }\n.ds-confirm__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; border-bottom: 1px solid var(--line, rgba(10, 10, 10, 0.12)); }\n.ds-confirm__title { margin: 0; font-size: 1.1rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }\n.ds-confirm__subtitle { margin: 0.25rem 0 0; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; line-height: 1.4; }\n.ds-confirm__close { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; flex: 0 0 auto; padding: 0; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: 50%; background: transparent; color: var(--ink, #0a0a0a); cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-confirm__close:hover { border-color: var(--ink, #0a0a0a); background: var(--ink, #0a0a0a); color: var(--paper, #fff); }\n.ds-confirm__close:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 2px; }\n.ds-confirm__close svg { width: 0.8rem; height: 0.8rem; }\n.ds-confirm__body { padding: 1rem 1.25rem; }\n.ds-confirm__body > p:first-child { margin: 0; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.86rem; line-height: 1.55; }\n.ds-confirm__label { display: block; margin-top: 1rem; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; line-height: 1.3; text-transform: uppercase; }\n.ds-confirm__textarea { width: 100%; min-height: 5rem; margin-top: 0.45rem; padding: 0.65rem 0.7rem; border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); border-radius: 10px; background: var(--paper, #fff); color: var(--ink, #0a0a0a); font: inherit; font-size: 0.86rem; line-height: 1.5; resize: vertical; }\n.ds-confirm__textarea:focus { border-color: var(--ink, #0a0a0a); outline: 2px solid var(--ink, #0a0a0a); outline-offset: 2px; }\n.ds-confirm__hint { margin: 0.4rem 0 0; color: var(--muted, rgba(10, 10, 10, 0.6)); font-size: 0.75rem; line-height: 1.4; }\n.ds-confirm__foot { display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; padding: 0.85rem 1.25rem; border-top: 1px solid var(--line, rgba(10, 10, 10, 0.12)); }\n.ds-confirm__cancel, .ds-confirm__confirm { display: inline-flex; align-items: center; justify-content: center; min-height: 2.35rem; padding: 0.45rem 1rem; border-radius: var(--radius-pill, 999px); font-family: inherit; font-size: 0.78rem; font-weight: 500; line-height: 1.2; cursor: pointer; transition: background-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), border-color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)), color var(--dur-base, 180ms) var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1)); }\n.ds-confirm__cancel { border: 1px solid var(--line, rgba(10, 10, 10, 0.12)); background: transparent; color: var(--ink, #0a0a0a); }\n.ds-confirm__cancel:hover { border-color: var(--line-strong, rgba(10, 10, 10, 0.2)); background: var(--soft, #f5f5f5); }\n.ds-confirm__confirm { border: 1px solid var(--ink, #0a0a0a); background: var(--ink, #0a0a0a); color: var(--paper, #fff); }\n.ds-confirm__confirm:hover:not(:disabled) { background: var(--paper, #fff); color: var(--ink, #0a0a0a); }\n.ds-confirm__confirm:disabled { border-color: var(--line, rgba(10, 10, 10, 0.12)); background: var(--soft, #f5f5f5); color: var(--muted, rgba(10, 10, 10, 0.6)); cursor: default; }\n.ds-confirm__cancel:focus-visible, .ds-confirm__confirm:focus-visible { outline: 2px solid var(--ink, #0a0a0a); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Outcome Ledger",
+    "overview": "The Quiet Outcome Ledger is a working page, not a pitch. It takes the pinned editorial world of white paper, near-black ink and Instrument Sans and compresses it into an app: one fixed translucent header, a compact portfolio title, one bordered filter panel, and two columns of soft, dated evidence cards. There is no chromatic accent and no equal-weight dashboard. Hierarchy comes from scale, weight, spacing, and two hairline-topped columns.\n\nThe ledger is read through two decisions: the financial quarter is the time frame, and the priority outcome is the lens. Person and search sit above; the filter panel holds the quarter first and the priority outcome second, with the outcome's description directly beneath its field and Complete beside it. Evidence is split into activities and goals, each card carrying only the latest date in the quarter, and each column ending in its own add row. Completion is a recorded decision: a required-reason dialog, then a disabled black Completed pill with a check and the reason in quotes, and later quarters saying \"Already achieved in [quarter]\".\n\nThe system stays quiet in motion as well: 140\u2013260ms state transitions, transform-and-opacity entrances, a short stagger that stops growing after the sixth card, and a reduced-motion fallback. The palette never signals state with colour; language, ink weight, and soft surfaces do that work. The page chrome stays free of demo badges and footer notes.",
+    "keyCharacteristics": [
+      "Achromatic paper-and-ink palette; soft grey is the only content surface.",
+      "Compact functional ramp: 32px portfolio title, 21px evidence heading, 15px card titles, 13px copy, 12px metadata.",
+      "One 1200px container under a fixed 64px translucent header.",
+      "One bordered filter panel ordered Financial quarter, then Priority outcome.",
+      "Two hairline-topped evidence columns ending in separate add rows.",
+      "Pill actions, rounded select fields, circular utility buttons.",
+      "Flat evidence cards; layered soft shadows only on floating menus, popovers and dialogs.",
+      "Completion as a required-reason dialog and disabled black Completed pill with a check, never a checkbox."
+    ],
+    "rules": [
+      {
+        "name": "The No Colour Accent Rule",
+        "body": "The palette is achromatic. Completion, selection and state are carried by ink and soft surfaces and by explicit language (\"Not completed\", \"Achieved in Q1 2026\"), never by green, red, amber or any chromatic status colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Soft Surface Rule",
+        "body": "Soft paper (#f5f5f5) belongs to content surfaces and interaction washes\u2014evidence cards, empty states, and interaction washes\u2014and is never a page or section background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Discipline Rule",
+        "body": "Rules are alpha ink, not grey paint: 12% for structure, 20% for emphasis, 55% for the checkbox boundary. Borders stay at 1px except that 1.5px control boundary; no decorative or one-sided accent bars.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text Floor Rule",
+        "body": "Functional metadata never drops below 0.75rem (12px): dates, counts, field labels, helper and status copy, and menu meta. No text anywhere goes below 11px; the only sub-12px exceptions are the 11.2px avatar initials and the 11.52px skip link.",
+        "section": "typography"
+      },
+      {
+        "name": "The Functional Scale Rule",
+        "body": "This is an app, not a landing page: display tops out at 2rem (32px), the evidence heading at 1.3rem (20.8px), card titles at 0.92rem (14.72px), and body at 0.82rem (13.12px). Do not restore 3.5rem titles or hero-type scale.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Date Rule",
+        "body": "Dates, counts and summary numerics use font-variant-numeric: tabular-nums. Card dates are right-aligned and sentence case; they are not another uppercase label.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quarter-Lens Rule",
+        "body": "There is one filter panel and its order is fixed: Financial quarter first, Priority outcome second. The quarter is the time frame and the priority outcome is the lens; never split them into separate filter chrome or an equal-weight dashboard of controls.",
+        "section": "layout"
+      },
+      {
+        "name": "The Two-Column Ledger Rule",
+        "body": "Evidence is two columns of activities and goals, each with a 1px ink top rule and its own add row. It is not a card grid or a tile dashboard; at 880px and below the ledger becomes one column.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Fixed Header Rule",
+        "body": "The header is 64px, fixed, and translucent\u201484% paper with saturate(180%) blur(20px) where backdrop-filter is supported\u2014closed by a 1px hairline. It carries the brand only.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Card Rule",
+        "body": "Evidence cards never carry a shadow. Their depth cue is the #f5f5f5 fill and a 1px 6% ink border; hover changes do not lift them.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Lift-Only-When-Floating Rule",
+        "body": "Shadow means \"detached from the page\". Use it only on menus, popovers and modal dialogs; flat controls respond with fill and border changes.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill-for-Actions Rule",
+        "body": "Pills are for actions and search; containers are rounded rectangles. A pill is never a container, and a panel is never fully round.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Circle Utility Rule",
+        "body": "Avatar, info, close, add-plus and chevron affordances are circles with 1px borders; on hover or open, the chevron's disc fills ink and the glyph inverts.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Recorded Completion Rule",
+        "body": "Completion is a required-reason decision, not a toggle. Complete opens the confirmation dialog; the reason is mandatory; the recorded state is a disabled black Completed pill with a check, the state sentence, and the quoted reason; later quarters say \"Already achieved in [quarter]\" while evidence remains editable.",
+        "section": "components"
+      },
+      {
+        "name": "The Separate Add Tasks Rule",
+        "body": "Add activity and Add goal are separate windows with separate row shapes: activity rows are date-only, and goal rows carry the \"Progressed\" label. Evidence cards never carry either label.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do keep the palette achromatic: ink #0a0a0a, paper #ffffff, soft #f5f5f5, alpha-ink rules; signal state with words and surface, not hue.",
+      "Do hold the functional floor: metadata 0.75rem (12px), nothing below 11px, card titles 0.92rem (14.72px), body 0.82rem (13.12px), display no larger than 2rem (32px) on desktop.",
+      "Do keep one filter panel ordered Financial quarter then Priority outcome, with the outcome description directly beneath its field and Complete beside it.",
+      "Do show only the latest matching date on each evidence card, right-aligned and tabular; keep cards flat on #f5f5f5.",
+      "Do keep Add activity and Add goal separate; show \"Progressed\" only in goal rows inside the add window.",
+      "Do require a reason before completion; after recording, disable the button to \"Completed\", show the reason in quotes, and use \"Already achieved in [quarter]\" in later quarters.",
+      "Do use 999px pills for actions, 12\u201320px rounded rectangles for fields and panels, circles for utility controls, and authored SVG at 1.5\u20131.6px stroke.",
+      "Do keep keyboard paths complete: arrow/Home/End/Escape menus, native dialog focus trapping, visible 2px ink focus, a 3:1 control boundary, and reduced-motion fallbacks.",
+      "Do keep the page chrome free of demo badges, coach-view notes, and footer bands."
+    ],
+    "donts": [
+      "Don't add a chromatic accent, gradient, glow or status colour; hierarchy is scale, weight, space and the soft surface.",
+      "Don't reintroduce a \"Synthetic demo\" badge or \"Coach view \u00b7 synthetic profiles\" note at the top.",
+      "Don't restore landing-page display scale or a second typeface.",
+      "Don't put \"Took place\" or \"Progressed\" labels on evidence cards.",
+      "Don't make completion a checkbox or allow a reasonless completion.",
+      "Don't combine the add-activity and add-goal windows into one.",
+      "Don't turn evidence into equal-weight dashboard tiles or nest cards inside cards.",
+      "Don't give flat cards shadows or hover lift; don't use hard offset shadows or zero-offset halos.",
+      "Don't use pill-shaped containers or square-cornered controls."
+    ]
+  }
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amaia’s Outcome Portfolio — Mahitahi Outcomes Tool</title>
+  <meta name="description" content="A kaupapa Māori mental wellbeing outcomes portfolio demo: choose a financial quarter and priority outcome, then curate the activities and goals that support it.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Cpath d='M9 23V9h3.2l3.8 7.2L19.8 9H23v14h-3v-8.6l-3.1 5.8h-1.8L12 14.4V23H9Z' fill='%23fff'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#main" aria-label="Mahitahi Outcomes Tool, go to main content">
+        <span class="brand__name">Mahitahi Outcomes Tool</span>
+      </a>
+      <div class="app-tabs" role="tablist" aria-label="View">
+        <button class="app-tab is-active" id="tab-user" type="button" role="tab" aria-selected="true" aria-controls="view-user" tabindex="0">User</button>
+        <button class="app-tab" id="tab-admin" type="button" role="tab" aria-selected="false" aria-controls="view-admin" tabindex="-1">Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view-user" role="tabpanel" aria-labelledby="tab-user">
+    <section class="page-head" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="portfolio-head">
+          <h1 class="portfolio-title" id="portfolio-title">Amaia’s Outcome Portfolio</h1>
+          <div class="picker person-picker" data-picker="person">
+            <button class="person-trigger" type="button" id="person-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="person-menu">
+              <span class="avatar" id="person-avatar" aria-hidden="true">AA</span>
+              <span class="person-trigger__text">
+                <span class="person-trigger__name" id="person-name">Amaia Apple</span>
+              </span>
+              <svg class="chevron person-trigger__chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="m3.5 6 4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="menu person-menu" id="person-menu" role="listbox" aria-label="Switch person" hidden></div>
+          </div>
+        </div>
+
+        <section class="filters" aria-label="Journal filters">
+          <div class="filter-row">
+            <span class="filter-label" id="quarter-label">Financial quarter</span>
+            <div class="filter-control">
+              <div class="picker quarter-picker" data-picker="quarter">
+                <button class="quarter-trigger" type="button" id="quarter-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="quarter-menu" aria-labelledby="quarter-label quarter-value">
+                  <span class="quarter-trigger__label" id="quarter-value">Q1 2026 · 30 Jul – 30 Sep</span>
+                  <span class="quarter-trigger__icon" aria-hidden="true">
+                    <svg class="chevron" viewBox="0 0 16 16" fill="none">
+                      <path d="m3.5 6 4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
+                <div class="menu quarter-menu" id="quarter-menu" role="listbox" aria-label="Financial quarter" hidden></div>
+              </div>
+              <div class="quarter-info-wrap">
+                <button class="info-button" type="button" id="quarter-info-button" aria-haspopup="dialog" aria-expanded="false" aria-controls="quarter-info" aria-label="About the financial quarter filter">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="3.4" r="1" fill="currentColor"/>
+                    <path d="M8 6.6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </button>
+                <div class="info-popover" id="quarter-info" role="dialog" aria-labelledby="quarter-info-title" hidden>
+                  <div class="info-popover__head">
+                    <p class="info-popover__title" id="quarter-info-title">How the quarter filter works</p>
+                    <button class="info-popover__close" type="button" id="quarter-info-close" aria-label="Close">
+                      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                      </svg>
+                    </button>
+                  </div>
+                  <p>Evidence is limited to the selected financial quarter. Activities are included by their date. Goals are included when they have a progress entry in the quarter.</p>
+                  <dl class="quarter-info__dates">
+                    <div><dt>Q1 2026</dt><dd>30 Jul – 30 Sep</dd></div>
+                    <div><dt>Q2 2026</dt><dd>1 Oct – 31 Dec</dd></div>
+                    <div><dt>Q3 2027</dt><dd>1 Jan – 31 Mar</dd></div>
+                    <div><dt>Q4 2027</dt><dd>1 Apr – 29 Jul</dd></div>
+                  </dl>
+                  <p class="info-popover__note">Completing a priority outcome is recorded once per financial year; later quarters show where it was achieved. Dates are synthetic demo data.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-row filter-row--outcome">
+            <span class="filter-label" id="outcome-field-label">Priority outcome</span>
+            <div class="filter-control filter-control--outcome">
+              <div class="outcome-primary">
+                <div class="picker outcome-picker" data-picker="outcome">
+                  <button class="outcome-trigger" type="button" id="outcome-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="outcome-menu" aria-labelledby="outcome-field-label outcome-label" aria-describedby="outcome-note">
+                    <span class="outcome-trigger__label" id="outcome-label">Be kinder to myself</span>
+                    <span class="outcome-trigger__icon" aria-hidden="true">
+                      <svg class="chevron" viewBox="0 0 16 16" fill="none">
+                        <path d="m3.5 6 4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="menu outcome-menu" id="outcome-menu" role="listbox" aria-label="Priority outcome" hidden></div>
+                </div>
+                <p class="outcome-note" id="outcome-note">Replace the inner critic with a voice you would use with a friend.</p>
+              </div>
+              <div class="completion" id="completion">
+                <button class="complete-button" type="button" id="outcome-complete" aria-haspopup="dialog" aria-controls="complete-dialog" aria-describedby="outcome-complete-state">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="m3.25 8.5 3 3 6.5-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span id="outcome-complete-label">Complete</span>
+                </button>
+              </div>
+              <div class="completion-notes" id="completion-notes" hidden>
+                <p class="completion__state" id="outcome-complete-state" tabindex="-1" aria-live="polite"></p>
+                <div class="completion__reason-box">
+                  <p class="completion__reason" id="outcome-complete-reason" hidden></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="evidence" aria-labelledby="evidence-title">
+      <div class="container">
+        <div class="evidence-heading">
+          <h2 id="evidence-title">Evidence</h2>
+        </div>
+
+        <div class="evidence-toolbar">
+          <header class="column-head">
+            <div class="column-head__label">
+              <h3 id="activities-title">Activities</h3>
+              <span class="column-count" id="activities-count">3</span>
+            </div>
+            <div class="search-field column-search" role="search">
+              <svg class="search-field__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m10.4 10.4 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <label class="sr-only" for="activities-search">Search activities</label>
+              <input class="search-input" id="activities-search" type="search" placeholder="Search activities" autocomplete="off" spellcheck="false">
+              <button class="search-clear" type="button" id="activities-search-clear" aria-label="Clear activity search" hidden>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="m4.5 4.5 7 7m0-7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+          </header>
+          <header class="column-head">
+            <div class="column-head__label">
+              <h3 id="goals-title">Goals</h3>
+              <span class="column-count" id="goals-count">3</span>
+            </div>
+            <div class="search-field column-search" role="search">
+              <svg class="search-field__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m10.4 10.4 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <label class="sr-only" for="goals-search">Search goals</label>
+              <input class="search-input" id="goals-search" type="search" placeholder="Search goals" autocomplete="off" spellcheck="false">
+              <button class="search-clear" type="button" id="goals-search-clear" aria-label="Clear goal search" hidden>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="m4.5 4.5 7 7m0-7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+          </header>
+        </div>
+
+        <div class="evidence-grid">
+          <section class="evidence-column" aria-labelledby="activities-title">
+            <ul class="evidence-list" id="activities-list"></ul>
+            <button class="add-evidence" type="button" data-kind="activity">
+              <span class="add-evidence__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M8 3.25v9.5M3.25 8h9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="add-evidence__label">Add activity</span>
+              <svg class="add-evidence__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </section>
+
+          <section class="evidence-column" aria-labelledby="goals-title">
+            <ul class="evidence-list" id="goals-list"></ul>
+            <button class="add-evidence" type="button" data-kind="goal">
+              <span class="add-evidence__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <path d="M8 3.25v9.5M3.25 8h9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="add-evidence__label">Add goal</span>
+              <svg class="add-evidence__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </section>
+        </div>
+
+        <noscript>
+          <p class="noscript">This demo needs JavaScript to switch outcomes and edit evidence.</p>
+        </noscript>
+
+        <p class="sr-only" id="live-region" aria-live="polite"></p>
+      </div>
+    </section>
+    </div>
+
+    <section class="admin-view" id="view-admin" role="tabpanel" aria-labelledby="tab-admin" hidden>
+      <div class="container admin-page">
+        <header class="admin-head">
+          <div class="admin-head__copy">
+            <h1 class="admin-title" id="admin-title">Outcomes against target</h1>
+            <p class="admin-sub">Every priority outcome, quarter by quarter, against an illustrative 75% target.</p>
+          </div>
+          <button class="admin-table-toggle" type="button" id="admin-table-toggle" aria-pressed="false">
+            <span id="admin-table-toggle-label">View table</span>
+          </button>
+        </header>
+
+        <div class="chart-card">
+          <div class="chart-scroll" id="chart-scroll">
+            <div class="admin-chart" id="admin-chart"></div>
+          </div>
+          <div class="admin-table-wrap" id="admin-table-wrap" hidden></div>
+          <div class="chart-tooltip" id="chart-tooltip" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <dialog class="library-dialog" id="library-dialog" aria-labelledby="library-title" aria-describedby="library-subtitle">
+    <div class="library-panel">
+      <header class="library-head">
+        <div>
+          <h2 id="library-title">Add activity</h2>
+          <p class="library-subtitle" id="library-subtitle">Amaia Apple · Be kinder to myself</p>
+        </div>
+        <button class="dialog-close" type="button" id="library-close" aria-label="Close">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </header>
+
+      <div class="library-body" id="library-body">
+        <div class="search-field library-search" role="search">
+          <svg class="search-field__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.3" stroke="currentColor" stroke-width="1.5"/>
+            <path d="m10.4 10.4 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <label class="sr-only" for="library-search">Search this evidence library</label>
+          <input class="search-input" id="library-search" type="search" placeholder="Search activities" autocomplete="off" spellcheck="false">
+          <button class="search-clear" type="button" id="library-search-clear" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="m4.5 4.5 7 7m0-7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <p class="library-hint" id="library-hint">Showing activities from Q1 2026 (30 Jul – 30 Sep).</p>
+
+        <section class="library-group" aria-labelledby="library-group-title">
+          <header class="library-group__head">
+            <h3 id="library-group-title">Activities</h3>
+            <span class="library-group__count" id="library-group-count">13</span>
+          </header>
+          <ul class="library-list" id="library-list"></ul>
+        </section>
+      </div>
+
+      <footer class="library-foot">
+        <p class="library-count" id="library-count" aria-live="polite">6 in evidence</p>
+        <button class="btn" type="button" id="library-done">Done</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog class="confirm-dialog" id="complete-dialog" aria-labelledby="complete-title" aria-describedby="complete-desc">
+    <div class="confirm-panel">
+      <header class="confirm-head">
+        <div>
+          <h2 id="complete-title">Complete this priority outcome?</h2>
+          <p class="confirm-subtitle" id="complete-subtitle">Be kinder to myself · Q1 2026</p>
+        </div>
+        <button class="dialog-close" type="button" id="complete-close" aria-label="Close">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </header>
+
+      <div class="confirm-body">
+        <p id="complete-desc">This records the priority outcome as completed in this quarter for this financial year.</p>
+        <label class="confirm-label" for="complete-reason">Why do you consider it complete?</label>
+        <textarea class="confirm-textarea" id="complete-reason" rows="3" placeholder="Talk about the activities and goals you have done to consider it complete"></textarea>
+      </div>
+
+      <footer class="confirm-foot">
+        <button class="btn btn--ghost" type="button" id="complete-cancel">Cancel</button>
+        <button class="btn" type="button" id="complete-confirm" disabled>Mark complete</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
